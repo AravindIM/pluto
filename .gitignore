@@ -1,0 +1,25 @@
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+*.bin
+
+#KDevelop
+.kdev4/
+*.kdev4
+*.kdevelop
+*.kdevelop.filelist
+*.kdevelop.pcs
+*.kdevses
+.*kate-swp
+build/
+
+.idea/
+.DS_Store
+.vscode
+
+.Trashes
+*.swp
+*.lock
+
