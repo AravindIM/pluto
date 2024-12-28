@@ -16,7 +16,7 @@
 	_start:
 %endmacro
 
-%macro string 2
+%macro string 2+
 	section .data
 	%1:     db %2,0
 	%1Len:  equ $-hello
