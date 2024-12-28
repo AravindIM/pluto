@@ -12,3 +12,8 @@
 	global _start 
 	_start:
 %endmacro
+
+%macro string 2
+	%1:     db %2,0
+	%1Len:  equ $-hello
+%endmacro
