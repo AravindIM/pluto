@@ -1,4 +1,4 @@
-%include "../lib/pluto-x86_64.asm"
+%include "../lib/pluto-x86.asm"
 
 main()
 	string hello, 'Hello world!', 10
