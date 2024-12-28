@@ -11,6 +11,7 @@
 
 %define main() main
 %macro main 0
+	section .text
 	global _start 
 	_start:
 %endmacro
